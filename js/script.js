@@ -140,7 +140,7 @@ const PRESENTES = [
   "Escolher o filme/série da semana, sem discussão",
   "Uma tarde de spa em casa",
   "Um passeio surpresa, vc só decide o dia",
-  "Carrinho da shein/shopee até R$100",
+  "Carrinho da shein/shopee até R$150",
   "2 minutos de cosquinha",
   // adicione mais presentes aqui
 ];
